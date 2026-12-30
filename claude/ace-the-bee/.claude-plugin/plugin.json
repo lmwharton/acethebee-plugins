@@ -1,0 +1,20 @@
+{
+  "name": "ace-the-bee",
+  "displayName": "Ace the Bee",
+  "version": "1.0.0",
+  "description": "Science Bee preparation for parents, guardians, teachers and coaches of students in grades 6 to 8. Find regional tournaments and registration deadlines, see how qualifying and scoring work, and build a week-by-week study schedule. No sign-in, and no student details needed. Ace the Bee is independently developed and is not affiliated with or endorsed by International Academic Competitions (IAC) or any competition organizer.",
+  "author": {
+    "name": "WhoAmI Labs LLC",
+    "email": "hello@acethebee.tech",
+    "url": "https://acethebee.tech/"
+  },
+  "homepage": "https://acethebee.tech/assistant/",
+  "license": "MIT",
+  "keywords": ["science bee", "study plan", "middle school", "tournaments", "parents", "teachers"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://acethebee.tech/assistant/",
+  "supportUrl": "https://acethebee.tech/contact/",
+  "privacyPolicyUrl": "https://acethebee.tech/assistant/privacy/",
+  "termsOfServiceUrl": "https://acethebee.tech/assistant/terms/",
+  "network": { "hosts": ["api.acethebee.tech"] }
+}

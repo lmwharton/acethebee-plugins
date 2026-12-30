@@ -1,0 +1,12 @@
+{
+  "name": "ace-the-bee",
+  "description": "Science Bee preparation for parents, guardians, teachers and coaches. Ace the Bee is independently developed and is not affiliated with or endorsed by International Academic Competitions (IAC) or any competition organizer.",
+  "owner": { "name": "WhoAmI Labs LLC", "email": "hello@acethebee.tech" },
+  "plugins": [
+    {
+      "name": "ace-the-bee",
+      "source": "./claude/ace-the-bee",
+      "description": "Science Bee dates, rules and study schedules for grades 6 to 8. Ace the Bee is independently developed and is not affiliated with or endorsed by International Academic Competitions (IAC) or any competition organizer."
+    }
+  ]
+}

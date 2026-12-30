@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "ace-the-bee": {
+      "type": "http",
+      "url": "https://api.acethebee.tech/mcp",
+      "extensions": { "com.openai": { "auth": { "type": "none" } } }
+    }
+  }
+}

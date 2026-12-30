@@ -1,0 +1,12 @@
+{
+  "name": "ace-the-bee",
+  "interface": { "displayName": "Ace the Bee" },
+  "plugins": [
+    {
+      "name": "ace-the-bee",
+      "source": { "source": "local", "path": "./openai/ace-the-bee" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_USE" },
+      "category": "Education & Research"
+    }
+  ]
+}

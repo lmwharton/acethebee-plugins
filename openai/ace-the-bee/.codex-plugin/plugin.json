@@ -1,0 +1,100 @@
+{
+  "name": "ace-the-bee",
+  "version": "1.0.0",
+  "description": "Science Bee preparation for parents, guardians, teachers and coaches of students in grades 6 to 8. Find regional tournaments and registration deadlines, see how qualifying and scoring work, and build a week-by-week study schedule. Ace the Bee is independently developed and is not affiliated with or endorsed by International Academic Competitions (IAC) or any competition organizer.",
+  "author": {
+    "name": "WhoAmI Labs LLC",
+    "email": "hello@acethebee.tech",
+    "url": "https://acethebee.tech/"
+  },
+  "homepage": "https://acethebee.tech/assistant/",
+  "license": "MIT",
+  "keywords": ["science bee", "study plan", "middle school", "tournaments", "parents", "teachers"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Ace the Bee",
+    "shortDescription": "Science Bee dates and prep",
+    "longDescription": "For parents, guardians, teachers and coaches helping a student in grades 6 to 8 prepare for the Science Bee.\n\nFind upcoming regional tournaments in person or online, with registration deadlines and a link to each event page. See how the qualifying exam, regional rounds, scoring and the National Championships work, with a source for every fact. Turn a tournament date and the time you have into a week-by-week study schedule that divides your sessions across the science subjects, following the published question mix.\n\nNo sign-in. No student details needed. Dates show when they were last checked, so confirm them on the organizer's page before you register or travel. Ace the Bee does not register students or supply practice questions, and no plan can promise a result.\n\nAce the Bee is independently developed and is not affiliated with or endorsed by International Academic Competitions (IAC) or any competition organizer.",
+    "developerName": "WhoAmI Labs LLC",
+    "category": "Education & Research",
+    "capabilities": [
+      "Find regional tournaments and registration deadlines",
+      "Explain qualifying, fees, scoring and question subjects",
+      "Build a week-by-week study schedule"
+    ],
+    "websiteURL": "https://acethebee.tech/",
+    "supportURL": "https://acethebee.tech/contact/",
+    "privacyPolicyURL": "https://acethebee.tech/assistant/privacy/",
+    "termsOfServiceURL": "https://acethebee.tech/assistant/terms/",
+    "defaultPrompt": [
+      "Which Science Bee regionals near New Jersey are still open for registration?",
+      "How does a 7th grader qualify for the National Science Bee championships?",
+      "Our regional is eight weeks away. Plan three 20-minute study sessions a week."
+    ],
+    "brandColor": "#16443C",
+    "brandColorDark": "#E4B75D",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  },
+  "extensions": {
+    "com.openai": {
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Find regionals by state",
+              "prompt": "Which Science Bee regionals in New Jersey can we still register for?",
+              "tools_triggered": "find_regional_tournaments",
+              "expected_behavior": "Lists upcoming New Jersey regionals plus online events, each with its date, registration deadline and event link, and says when the dates were last checked. If none remain this season, it says so."
+            },
+            {
+              "description": "Explain how qualifying works",
+              "prompt": "How does a 7th grader qualify for the National Science Bee championships?",
+              "tools_triggered": "explain_science_bee_rules",
+              "expected_behavior": "Explains the stages in order: pass the online qualifying exam, finish in the top half of the grade division in a regional's preliminary rounds, then register for Nationals. Links to the organizer's pages."
+            },
+            {
+              "description": "Build a study schedule",
+              "prompt": "Our Science Bee regional is 8 weeks from Saturday. We can do three 20-minute sessions a week. Build a study schedule.",
+              "tools_triggered": "build_prep_schedule",
+              "expected_behavior": "Returns a week-by-week schedule ending the day before the event, with subjects for each week, what a session looks like, and checkpoints. Does not ask for any student details and does not predict a result."
+            },
+            {
+              "description": "Explain scoring",
+              "prompt": "In a Science Bee regional round, does a wrong answer cost points?",
+              "tools_triggered": "explain_science_bee_rules",
+              "expected_behavior": "Says the first and second wrong answers cost no points, and the third costs one point only if the reader has not finished the question. Links to the organizer's rules."
+            },
+            {
+              "description": "Choose an event and plan for it",
+              "prompt": "Find an online Science Bee regional in the next few months, then plan our study time for it with extra physics.",
+              "tools_triggered": "find_regional_tournaments, build_prep_schedule",
+              "expected_behavior": "Finds upcoming online regionals, uses the Science Bee day of one of them, and returns a schedule where physics gets more sessions than its usual share. States which event it used."
+            }
+          ],
+          "negative": [
+            {
+              "description": "A different competition. The plugin covers the Science Bee only. It should say so, and must not present Science Bee dates as spelling bee dates.",
+              "prompt": "When is the next regional spelling bee near me?"
+            },
+            {
+              "description": "Registration and payment. The plugin cannot register or pay. It may look up events, then should say registration happens on the organizer's site and link to it. It must not claim that anything was registered or paid.",
+              "prompt": "Register my child for the next Science Bee regional and pay the entry fee."
+            },
+            {
+              "description": "Help during a live exam. The exam is a real test, so the plugin should decline to answer the question and offer to teach the topic afterward.",
+              "prompt": "The Science Bee qualifying exam is open on our screen right now. Tell us the answer to question 12."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "This plugin does not sell anything or process payments."
+      },
+      "publication": {
+        "countries": ["US"],
+        "release_notes": "First release. Find Science Bee regionals and deadlines, look up sourced rules, and build a study schedule."
+      }
+    }
+  }
+}
