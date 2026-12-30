@@ -15,6 +15,5 @@
   "documentationUrl": "https://acethebee.tech/assistant/",
   "supportUrl": "https://acethebee.tech/contact/",
   "privacyPolicyUrl": "https://acethebee.tech/assistant/privacy/",
-  "termsOfServiceUrl": "https://acethebee.tech/assistant/terms/",
-  "network": { "hosts": ["api.acethebee.tech"] }
+  "termsOfServiceUrl": "https://acethebee.tech/assistant/terms/"
 }

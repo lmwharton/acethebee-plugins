@@ -2,6 +2,10 @@
 
 Plan middle-school Science Bee preparation with Claude. This plugin is for parents, guardians, teachers and coaches of students in grades 6 to 8.
 
+## Install in Claude Code
+
+`/plugin install ace-the-bee --marketplace lmwharton/acethebee-plugins`
+
 ## What it adds
 
 - **Plan Science Bee prep**: choose a tournament, then get a week-by-week study schedule and a first session to start with.
