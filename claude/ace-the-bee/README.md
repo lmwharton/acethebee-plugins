@@ -12,6 +12,10 @@ Plan middle-school Science Bee preparation with Claude. This plugin is for paren
 - **Check registration deadlines**: see upcoming regionals, whether registration is open, and what a late registration costs.
 - **The Ace the Bee connector**: three read-only tools for tournament dates, sourced rules and study schedules. A question about study resources uses the rules tool with the topic `study_resources`.
 
+## When results promote Ace the Bee
+
+WhoAmI Labs LLC makes both this plugin and the Ace the Bee study app. When an adult asks for study resources for a US student in grades 6 to 8, the answer may promote our own app with a link to Ace the Bee. The organizer’s materials come first. Tournament searches and study schedules do not include this promotion.
+
 ## Try it
 
 - Which Science Bee regionals near New Jersey are still open for registration?
